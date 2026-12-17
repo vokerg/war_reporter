@@ -2,31 +2,31 @@
   "configuration_errors": [
     "X_BEARER_TOKEN is not configured"
   ],
-  "errors": 37,
-  "items_added": 150,
+  "errors": 41,
+  "items_added": 345,
   "items_withheld_recent": 0,
   "items_withheld_undated": 0,
-  "last_run_at": "2026-12-17T03:28:38.732343Z",
+  "last_run_at": "2026-12-17T10:23:10.801564Z",
   "last_successful_run_at": null,
   "per_source": {
     "agentstvo-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:08.263350Z",
-      "fetched": 74,
-      "last_success_at": "2026-12-17T03:28:08.263366Z",
+      "added": 5,
+      "checked_at": "2026-12-17T10:22:15.227834Z",
+      "fetched": 71,
+      "last_success_at": "2026-12-17T10:22:15.227844Z",
       "status": "ok",
-      "stored": 74,
+      "stored": 71,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "andrew-perpetua-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "ap-web": {
       "added": 11,
-      "checked_at": "2026-12-17T03:27:07.412715Z",
+      "checked_at": "2026-12-17T10:21:40.130917Z",
       "error": "HTTPError: http_403",
       "fetched": 12,
       "last_success_at": "2026-08-25T10:46:15.896599Z",
@@ -36,25 +36,25 @@
       "withheld_undated": 0
     },
     "babel-rss": {
-      "checked_at": "2026-12-17T03:27:25.621355Z",
+      "checked_at": "2026-12-17T10:21:51.881824Z",
       "error": "HTTPError: http_404",
       "status": "error"
     },
     "bbc-russian-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:10.752705Z",
-      "fetched": 254,
-      "last_success_at": "2026-12-17T03:28:10.752721Z",
+      "added": 6,
+      "checked_at": "2026-12-17T10:22:17.518839Z",
+      "fetched": 240,
+      "last_success_at": "2026-12-17T10:22:17.518849Z",
       "status": "ok",
-      "stored": 254,
+      "stored": 240,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "bbc-ukraine-rss": {
-      "added": 11,
-      "checked_at": "2026-12-17T03:28:13.805723Z",
+      "added": 9,
+      "checked_at": "2026-12-17T10:22:11.830145Z",
       "fetched": 24,
-      "last_success_at": "2026-12-17T03:28:13.805731Z",
+      "last_success_at": "2026-12-17T10:22:11.830155Z",
       "status": "ok",
       "stored": 24,
       "withheld_recent": 0,
@@ -62,34 +62,34 @@
     },
     "bellingcat-rss": {
       "added": 0,
-      "checked_at": "2026-12-17T03:27:08.648440Z",
+      "checked_at": "2026-12-17T10:21:40.523030Z",
       "fetched": 1,
-      "last_success_at": "2026-12-17T03:27:08.648452Z",
+      "last_success_at": "2026-12-17T10:21:40.523039Z",
       "status": "ok",
       "stored": 1,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "benjamin-pittet-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "black-bird-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "brady-africk-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "brussinf-tg": {
       "added": 0,
-      "checked_at": "2026-12-17T03:28:03.018393Z",
+      "checked_at": "2026-12-17T10:22:11.110773Z",
       "fetched": 8,
-      "last_success_at": "2026-12-17T03:28:03.018403Z",
+      "last_success_at": "2026-12-17T10:22:11.110782Z",
       "status": "ok",
       "stored": 8,
       "withheld_recent": 0,
@@ -97,29 +97,30 @@
     },
     "butusov-tg": {
       "added": 0,
-      "checked_at": "2026-12-17T03:28:12.111804Z",
+      "checked_at": "2026-12-17T10:22:18.648745Z",
+      "error": "ConnectionError: connection_error",
       "fetched": 125,
       "last_success_at": "2026-12-17T03:28:12.111819Z",
-      "status": "ok",
+      "status": "error",
       "stored": 125,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "calibre-obscura-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "censor-rss": {
-      "checked_at": "2026-12-17T03:27:50.572668Z",
-      "error": "CollectionError: collection_error",
+      "checked_at": "2026-12-17T10:21:57.944222Z",
+      "error": "HTTPError: http_403",
       "status": "error"
     },
     "cir-rss": {
       "added": 0,
-      "checked_at": "2026-12-17T03:27:07.948262Z",
+      "checked_at": "2026-12-17T10:21:50.836024Z",
       "fetched": 0,
-      "last_success_at": "2026-12-17T03:27:07.948270Z",
+      "last_success_at": "2026-12-17T10:21:50.836027Z",
       "status": "ok",
       "stored": 0,
       "withheld_recent": 0,
@@ -127,7 +128,7 @@
     },
     "cit-web": {
       "added": 3,
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "fetched": 8,
       "last_success_at": "2026-12-16T17:04:50.688101Z",
       "next_due_at": "2026-12-17T17:04:50.688101Z",
@@ -137,59 +138,58 @@
       "withheld_undated": 0
     },
     "cit-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "colonelcassad-tg": {
-      "added": 7,
-      "checked_at": "2026-12-17T03:28:21.266969Z",
+      "added": 18,
+      "checked_at": "2026-12-17T10:23:05.421937Z",
       "fetched": 545,
-      "last_success_at": "2026-12-17T03:28:21.266987Z",
+      "last_success_at": "2026-12-17T10:23:05.421956Z",
       "status": "ok",
       "stored": 545,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "covert-shores-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "critical-threats-web": {
-      "added": 2,
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "added": 1,
+      "checked_at": "2026-12-17T10:21:43.647331Z",
       "fetched": 12,
-      "last_success_at": "2026-12-16T05:55:00.208564Z",
-      "next_due_at": "2026-12-17T05:55:00.208564Z",
-      "status": "skipped_cadence",
+      "last_success_at": "2026-12-17T10:21:43.647340Z",
+      "status": "ok",
       "stored": 12,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "csis-rss": {
-      "checked_at": "2026-12-17T03:27:07.658826Z",
+      "checked_at": "2026-12-17T10:21:40.433821Z",
       "error": "HTTPError: http_404",
       "status": "error"
     },
     "cyber-boroshno-tg": {
       "added": 0,
-      "checked_at": "2026-12-17T03:27:14.491699Z",
-      "fetched": 14,
-      "last_success_at": "2026-12-17T03:27:14.491709Z",
+      "checked_at": "2026-12-17T10:21:46.852543Z",
+      "fetched": 13,
+      "last_success_at": "2026-12-17T10:21:46.852554Z",
       "status": "ok",
-      "stored": 14,
+      "stored": 13,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "dara-massicot-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "deepstate-map": {
       "added": 0,
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "fetched": 1,
       "last_success_at": "2026-12-16T17:04:46.817635Z",
       "next_due_at": "2026-12-17T17:04:46.817635Z",
@@ -200,174 +200,172 @@
     },
     "deepstate-tg": {
       "added": 0,
-      "checked_at": "2026-12-17T03:28:04.507090Z",
-      "fetched": 62,
-      "last_success_at": "2026-12-17T03:28:04.507098Z",
+      "checked_at": "2026-12-17T10:22:03.815518Z",
+      "fetched": 59,
+      "last_success_at": "2026-12-17T10:22:03.815527Z",
       "status": "ok",
-      "stored": 62,
+      "stored": 59,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "defence-express-rss": {
-      "checked_at": "2026-12-17T03:27:08.767123Z",
+      "checked_at": "2026-12-17T10:21:42.057257Z",
       "error": "HTTPError: http_404",
       "status": "error"
     },
     "defmon-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "dw-rss": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:17.537758Z",
-      "fetched": 18,
-      "last_success_at": "2026-12-17T03:28:17.537776Z",
+      "added": 1,
+      "checked_at": "2026-12-17T10:22:10.723178Z",
+      "fetched": 16,
+      "last_success_at": "2026-12-17T10:22:10.723188Z",
       "status": "ok",
-      "stored": 18,
+      "stored": 16,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "eu-council-rss": {
-      "checked_at": "2026-12-17T03:27:07.562495Z",
+      "checked_at": "2026-12-17T10:21:40.296664Z",
       "error": "HTTPError: http_403",
       "status": "error"
     },
     "eyes-on-russia": {
-      "checked_at": "2026-12-17T03:27:07.506570Z",
+      "checked_at": "2026-12-17T10:21:40.220582Z",
       "error": "CollectionError: collection_error",
       "status": "error"
     },
     "fighterbomber-tg": {
       "added": 0,
-      "checked_at": "2026-12-17T03:27:59.816249Z",
+      "checked_at": "2026-12-17T10:22:03.815714Z",
       "fetched": 0,
-      "last_success_at": "2026-12-17T03:27:59.816259Z",
+      "last_success_at": "2026-12-17T10:22:03.815718Z",
       "status": "ok",
       "stored": 0,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "france24-rss": {
-      "added": 11,
-      "checked_at": "2026-12-17T03:28:18.236531Z",
+      "added": 16,
+      "checked_at": "2026-12-17T10:22:08.790684Z",
       "fetched": 30,
-      "last_success_at": "2026-12-17T03:28:18.236571Z",
+      "last_success_at": "2026-12-17T10:22:08.790695Z",
       "status": "ok",
       "stored": 30,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "franz-gady-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "frontelligence-web": {
       "added": 0,
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:40.202114Z",
       "fetched": 1,
-      "last_success_at": "2026-12-16T05:54:19.114324Z",
-      "next_due_at": "2026-12-17T05:54:19.114324Z",
-      "status": "skipped_cadence",
+      "last_success_at": "2026-12-17T10:21:40.202125Z",
+      "status": "ok",
       "stored": 1,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "frontelligence-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "geoconfirmed-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "grey-zone-tg": {
       "added": 0,
-      "checked_at": "2026-12-17T03:28:13.248172Z",
+      "checked_at": "2026-12-17T10:22:15.943750Z",
       "fetched": 0,
-      "last_success_at": "2026-12-17T03:28:13.248181Z",
+      "last_success_at": "2026-12-17T10:22:15.943754Z",
       "status": "ok",
       "stored": 0,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "guardian-rss": {
-      "added": 15,
-      "checked_at": "2026-12-17T03:28:19.509588Z",
+      "added": 21,
+      "checked_at": "2026-12-17T10:22:20.038156Z",
       "fetched": 45,
-      "last_success_at": "2026-12-17T03:28:19.509603Z",
+      "last_success_at": "2026-12-17T10:22:20.038167Z",
       "status": "ok",
       "stored": 45,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "hromadske-rss": {
-      "checked_at": "2026-12-17T03:27:44.608131Z",
+      "checked_at": "2026-12-17T10:21:54.213108Z",
       "error": "HTTPError: http_404",
       "status": "error"
     },
     "iiss-rss": {
-      "checked_at": "2026-12-17T03:27:07.490996Z",
+      "checked_at": "2026-12-17T10:21:40.317688Z",
       "error": "HTTPError: http_403",
       "status": "error"
     },
     "informnapalm-rss": {
-      "checked_at": "2026-12-17T03:27:07.810055Z",
+      "checked_at": "2026-12-17T10:21:40.262464Z",
       "error": "HTTPError: http_403",
       "status": "error"
     },
     "insider-rss": {
-      "checked_at": "2026-12-17T03:27:08.095259Z",
+      "checked_at": "2026-12-17T10:21:40.717117Z",
       "error": "CollectionError: collection_error",
       "status": "error"
     },
     "istories-rss": {
-      "checked_at": "2026-12-17T03:27:08.836433Z",
+      "checked_at": "2026-12-17T10:21:40.626641Z",
       "error": "HTTPError: http_403",
       "status": "error"
     },
     "isw-rss": {
-      "checked_at": "2026-12-17T03:27:07.484198Z",
+      "checked_at": "2026-12-17T10:21:40.209882Z",
       "error": "HTTPError: http_403",
       "status": "error"
     },
     "konrad-muzyka-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "kotenok-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:16.529711Z",
-      "fetched": 169,
-      "last_success_at": "2026-12-17T03:28:16.529728Z",
+      "added": 6,
+      "checked_at": "2026-12-17T10:22:20.314624Z",
+      "fetched": 165,
+      "last_success_at": "2026-12-17T10:22:20.314639Z",
       "status": "ok",
-      "stored": 169,
+      "stored": 165,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "kyiv-independent-rss": {
-      "checked_at": "2026-12-17T03:27:07.851813Z",
+      "checked_at": "2026-12-17T10:21:40.530757Z",
       "error": "HTTPError: http_404",
       "status": "error"
     },
     "lawrence-freedman-rss": {
-      "added": 2,
-      "checked_at": "2026-12-17T03:27:07.826875Z",
-      "error": "HTTPError: http_403",
+      "added": 3,
+      "checked_at": "2026-12-17T10:21:42.057085Z",
       "fetched": 3,
-      "last_success_at": "2026-12-16T23:26:54.261072Z",
-      "status": "error",
+      "last_success_at": "2026-12-17T10:21:42.057099Z",
+      "status": "ok",
       "stored": 3,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "liveuamap-web": {
       "added": 1,
-      "checked_at": "2026-12-17T03:27:34.507798Z",
+      "checked_at": "2026-12-17T10:21:54.207217Z",
       "error": "HTTPError: http_403",
       "fetched": 1,
       "last_success_at": "2026-10-28T19:57:20.071759Z",
@@ -377,50 +375,50 @@
       "withheld_undated": 0
     },
     "magyar-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:00.785351Z",
+      "added": 2,
+      "checked_at": "2026-12-17T10:22:02.516159Z",
       "fetched": 15,
-      "last_success_at": "2026-12-17T03:28:00.785367Z",
+      "last_success_at": "2026-12-17T10:22:02.516170Z",
       "status": "ok",
       "stored": 15,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "meduza-rss": {
-      "added": 3,
-      "checked_at": "2026-12-17T03:28:08.963035Z",
+      "added": 9,
+      "checked_at": "2026-12-17T10:22:14.462456Z",
       "fetched": 30,
-      "last_success_at": "2026-12-17T03:28:08.963052Z",
+      "last_success_at": "2026-12-17T10:22:14.462467Z",
       "status": "ok",
       "stored": 30,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "michael-kofman-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "mick-ryan-rss": {
-      "checked_at": "2026-12-17T03:27:09.128192Z",
+      "checked_at": "2026-12-17T10:21:43.086496Z",
       "error": "HTTPError: http_404",
       "status": "error"
     },
     "milinfolive-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:17.805210Z",
-      "fetched": 165,
-      "last_success_at": "2026-12-17T03:28:17.805228Z",
+      "added": 7,
+      "checked_at": "2026-12-17T10:22:22.727551Z",
+      "fetched": 162,
+      "last_success_at": "2026-12-17T10:22:22.727568Z",
       "status": "ok",
-      "stored": 165,
+      "stored": 162,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "militarnyi-rss": {
       "added": 0,
-      "checked_at": "2026-12-17T03:27:07.851690Z",
+      "checked_at": "2026-12-17T10:21:40.523123Z",
       "fetched": 0,
-      "last_success_at": "2026-12-17T03:27:07.851698Z",
+      "last_success_at": "2026-12-17T10:21:40.523126Z",
       "status": "ok",
       "stored": 0,
       "withheld_recent": 0,
@@ -428,17 +426,18 @@
     },
     "militaryland-rss": {
       "added": 0,
-      "checked_at": "2026-12-17T03:27:11.274838Z",
+      "checked_at": "2026-12-17T10:21:40.717238Z",
+      "error": "CollectionError: collection_error",
       "fetched": 2,
       "last_success_at": "2026-12-17T03:27:11.274853Z",
-      "status": "ok",
+      "status": "error",
       "stored": 2,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "molfar-web": {
       "added": 0,
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "fetched": 12,
       "last_success_at": "2026-12-16T17:05:05.161095Z",
       "next_due_at": "2026-12-17T17:05:05.161095Z",
@@ -448,102 +447,100 @@
       "withheld_undated": 0
     },
     "moscow-times-rss": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:12.412178Z",
-      "fetched": 48,
-      "last_success_at": "2026-12-17T03:28:12.412195Z",
+      "added": 2,
+      "checked_at": "2026-12-17T10:22:12.650430Z",
+      "fetched": 46,
+      "last_success_at": "2026-12-17T10:22:12.650443Z",
       "status": "ok",
-      "stored": 48,
+      "stored": 46,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "nato-rss": {
-      "checked_at": "2026-12-17T03:27:09.966140Z",
+      "checked_at": "2026-12-17T10:21:42.848173Z",
       "error": "HTTPError: http_404",
       "status": "error"
     },
     "necro-mancer-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "noelreports-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "novaya-europe-rss": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:20.837650Z",
+      "added": 9,
+      "checked_at": "2026-12-17T10:22:22.498630Z",
       "fetched": 100,
-      "last_success_at": "2026-12-17T03:28:20.837666Z",
+      "last_success_at": "2026-12-17T10:22:22.498639Z",
       "status": "ok",
       "stored": 100,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "nrg8000-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "older-edda-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:05.672327Z",
-      "fetched": 29,
-      "last_success_at": "2026-12-17T03:28:05.672336Z",
+      "added": 2,
+      "checked_at": "2026-12-17T10:22:14.034415Z",
+      "fetched": 30,
+      "last_success_at": "2026-12-17T10:22:14.034426Z",
       "status": "ok",
-      "stored": 29,
+      "stored": 30,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "oryx-web": {
       "added": 0,
-      "checked_at": "2026-12-17T03:27:02.473515Z",
-      "fetched": 6,
-      "last_success_at": "2026-12-16T05:55:06.391901Z",
-      "next_due_at": "2026-12-17T05:55:06.391901Z",
-      "status": "skipped_cadence",
-      "stored": 6,
+      "checked_at": "2026-12-17T10:22:18.635252Z",
+      "fetched": 11,
+      "last_success_at": "2026-12-17T10:22:18.635263Z",
+      "status": "ok",
+      "stored": 11,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "osinttechnical-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "pasi-paroinen-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "phillips-obrien-rss": {
-      "added": 5,
-      "checked_at": "2026-12-17T03:27:07.948163Z",
-      "error": "HTTPError: http_403",
+      "added": 4,
+      "checked_at": "2026-12-17T10:21:42.848018Z",
       "fetched": 5,
-      "last_success_at": "2026-12-16T23:26:54.957054Z",
-      "status": "error",
+      "last_success_at": "2026-12-17T10:21:42.848028Z",
+      "status": "ok",
       "stored": 5,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "poddubny-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:10.135308Z",
-      "fetched": 83,
-      "last_success_at": "2026-12-17T03:28:10.135317Z",
+      "added": 3,
+      "checked_at": "2026-12-17T10:22:15.943532Z",
+      "fetched": 82,
+      "last_success_at": "2026-12-17T10:22:15.943543Z",
       "status": "ok",
-      "stored": 83,
+      "stored": 82,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "pravda-rss": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:27:13.954497Z",
+      "added": 20,
+      "checked_at": "2026-12-17T10:21:45.474186Z",
       "fetched": 20,
-      "last_success_at": "2026-12-17T03:27:13.954507Z",
+      "last_success_at": "2026-12-17T10:21:45.474197Z",
       "status": "ok",
       "stored": 20,
       "withheld_recent": 0,
@@ -551,17 +548,18 @@
     },
     "readovka-tg": {
       "added": 0,
-      "checked_at": "2026-12-17T03:28:18.911588Z",
+      "checked_at": "2026-12-17T10:22:18.635416Z",
+      "error": "ConnectionError: connection_error",
       "fetched": 241,
       "last_success_at": "2026-12-17T03:28:18.911606Z",
-      "status": "ok",
+      "status": "error",
       "stored": 241,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "reuters-web": {
       "added": 1,
-      "checked_at": "2026-12-17T03:27:07.884558Z",
+      "checked_at": "2026-12-17T10:21:40.202255Z",
       "error": "HTTPError: http_401",
       "fetched": 1,
       "last_success_at": "2026-08-16T07:39:57.574010Z",
@@ -572,34 +570,34 @@
     },
     "rferl-rss": {
       "added": 0,
-      "checked_at": "2026-12-17T03:27:07.818992Z",
+      "checked_at": "2026-12-17T10:21:40.243835Z",
       "fetched": 0,
-      "last_success_at": "2026-12-17T03:27:07.819001Z",
+      "last_success_at": "2026-12-17T10:21:40.243844Z",
       "status": "ok",
       "stored": 0,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "rob-lee-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "romanov-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:09.573387Z",
-      "fetched": 42,
-      "last_success_at": "2026-12-17T03:28:09.573396Z",
+      "added": 7,
+      "checked_at": "2026-12-17T10:22:16.687135Z",
+      "fetched": 49,
+      "last_success_at": "2026-12-17T10:22:16.687148Z",
       "status": "ok",
-      "stored": 42,
+      "stored": 49,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ru-belgorod-tg": {
       "added": 0,
-      "checked_at": "2026-12-17T03:27:44.607982Z",
+      "checked_at": "2026-12-17T10:21:57.944147Z",
       "fetched": 0,
-      "last_success_at": "2026-12-17T03:27:44.607990Z",
+      "last_success_at": "2026-12-17T10:21:57.944150Z",
       "status": "ok",
       "stored": 0,
       "withheld_recent": 0,
@@ -607,34 +605,34 @@
     },
     "ru-bryansk-tg": {
       "added": 0,
-      "checked_at": "2026-12-17T03:27:55.036210Z",
+      "checked_at": "2026-12-17T10:22:01.298144Z",
       "fetched": 5,
-      "last_success_at": "2026-12-17T03:27:55.036218Z",
+      "last_success_at": "2026-12-17T10:22:01.298154Z",
       "status": "ok",
       "stored": 5,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ru-kremlin-web": {
-      "checked_at": "2026-12-17T03:28:38.727900Z",
+      "checked_at": "2026-12-17T10:23:10.797900Z",
       "error": "ConnectTimeout: timeout",
       "status": "error"
     },
     "ru-kursk-tg": {
       "added": 0,
-      "checked_at": "2026-12-17T03:27:46.491233Z",
-      "fetched": 6,
-      "last_success_at": "2026-12-17T03:27:46.491241Z",
+      "checked_at": "2026-12-17T10:21:57.944024Z",
+      "fetched": 5,
+      "last_success_at": "2026-12-17T10:21:57.944033Z",
       "status": "ok",
-      "stored": 6,
+      "stored": 5,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ru-mid-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:13.247720Z",
+      "added": 7,
+      "checked_at": "2026-12-17T10:22:21.789573Z",
       "fetched": 174,
-      "last_success_at": "2026-12-17T03:28:13.247738Z",
+      "last_success_at": "2026-12-17T10:22:21.789591Z",
       "status": "ok",
       "stored": 174,
       "withheld_recent": 0,
@@ -642,194 +640,194 @@
     },
     "ru-mid-web": {
       "added": 2,
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:45.875916Z",
+      "error": "ConnectionError: connection_error",
       "fetched": 4,
       "last_success_at": "2026-12-16T05:55:00.179646Z",
-      "next_due_at": "2026-12-17T05:55:00.179646Z",
-      "status": "skipped_cadence",
+      "status": "error",
       "stored": 4,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ru-mod-tg": {
-      "added": 1,
-      "checked_at": "2026-12-17T03:28:11.472582Z",
-      "fetched": 157,
-      "last_success_at": "2026-12-17T03:28:11.472600Z",
+      "added": 7,
+      "checked_at": "2026-12-17T10:22:13.346359Z",
+      "fetched": 152,
+      "last_success_at": "2026-12-17T10:22:13.346369Z",
       "status": "ok",
-      "stored": 157,
+      "stored": 152,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ru-mod-web": {
-      "checked_at": "2026-12-17T03:28:08.263571Z",
+      "checked_at": "2026-12-17T10:22:19.485372Z",
       "error": "ConnectTimeout: timeout",
       "status": "error"
     },
     "ru-ria-tg": {
-      "added": 3,
-      "checked_at": "2026-12-17T03:28:18.606535Z",
-      "fetched": 453,
-      "last_success_at": "2026-12-17T03:28:18.606562Z",
+      "added": 17,
+      "checked_at": "2026-12-17T10:22:21.338859Z",
+      "fetched": 440,
+      "last_success_at": "2026-12-17T10:22:21.338870Z",
       "status": "ok",
-      "stored": 453,
+      "stored": 440,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ru-sevastopol-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:06.639364Z",
-      "fetched": 50,
-      "last_success_at": "2026-12-17T03:28:06.639375Z",
+      "added": 6,
+      "checked_at": "2026-12-17T10:22:14.750446Z",
+      "fetched": 54,
+      "last_success_at": "2026-12-17T10:22:14.750456Z",
       "status": "ok",
-      "stored": 50,
+      "stored": 54,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ru-tass-web": {
       "added": 1,
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:58.429587Z",
       "fetched": 1,
-      "last_success_at": "2026-12-16T05:54:54.985320Z",
-      "next_due_at": "2026-12-17T05:54:54.985320Z",
-      "status": "skipped_cadence",
+      "last_success_at": "2026-12-17T10:21:58.429597Z",
+      "status": "ok",
       "stored": 1,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ru-zvezda-tg": {
-      "added": 5,
-      "checked_at": "2026-12-17T03:28:19.903702Z",
-      "fetched": 396,
-      "last_success_at": "2026-12-17T03:28:19.903718Z",
+      "added": 17,
+      "checked_at": "2026-12-17T10:22:32.918609Z",
+      "fetched": 387,
+      "last_success_at": "2026-12-17T10:22:32.918627Z",
       "status": "ok",
-      "stored": 396,
+      "stored": 387,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "rusi-rss": {
-      "checked_at": "2026-12-17T03:27:07.913586Z",
+      "checked_at": "2026-12-17T10:21:40.434154Z",
       "error": "HTTPError: http_404",
       "status": "error"
     },
     "russia-contingency-rss": {
-      "checked_at": "2026-12-17T03:27:07.455728Z",
-      "error": "HTTPError: http_403",
+      "checked_at": "2026-12-17T10:21:40.210697Z",
+      "error": "HTTPError: http_404",
       "status": "error"
     },
     "rvvoenkor-tg": {
-      "added": 1,
-      "checked_at": "2026-12-17T03:28:20.578239Z",
-      "fetched": 352,
-      "last_success_at": "2026-12-17T03:28:20.578256Z",
+      "added": 19,
+      "checked_at": "2026-12-17T10:22:36.826503Z",
+      "fetched": 355,
+      "last_success_at": "2026-12-17T10:22:36.826519Z",
       "status": "ok",
-      "stored": 352,
+      "stored": 355,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "rybar-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:14.962875Z",
+      "added": 6,
+      "checked_at": "2026-12-17T10:22:18.240464Z",
       "fetched": 102,
-      "last_success_at": "2026-12-17T03:28:14.962889Z",
+      "last_success_at": "2026-12-17T10:22:18.240475Z",
       "status": "ok",
       "stored": 102,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "samuel-bendett-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "sashakots-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:16.756680Z",
-      "fetched": 107,
-      "last_success_at": "2026-12-17T03:28:16.756696Z",
+      "added": 3,
+      "checked_at": "2026-12-17T10:22:19.829717Z",
+      "fetched": 104,
+      "last_success_at": "2026-12-17T10:22:19.829726Z",
       "status": "ok",
-      "stored": 107,
+      "stored": 104,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "sladkov-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:09.171003Z",
+      "added": 1,
+      "checked_at": "2026-12-17T10:22:16.506065Z",
       "fetched": 14,
-      "last_success_at": "2026-12-17T03:28:09.171019Z",
+      "last_success_at": "2026-12-17T10:22:16.506074Z",
       "status": "ok",
       "stored": 14,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "special-kherson-cat-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "sternenko-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:16.259647Z",
-      "fetched": 169,
-      "last_success_at": "2026-12-17T03:28:16.259664Z",
+      "added": 7,
+      "checked_at": "2026-12-17T10:22:19.134021Z",
+      "fetched": 168,
+      "last_success_at": "2026-12-17T10:22:19.134031Z",
       "status": "ok",
-      "stored": 169,
+      "stored": 168,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "suspilne-rss": {
-      "checked_at": "2026-12-17T03:27:07.808694Z",
+      "checked_at": "2026-12-17T10:21:40.326440Z",
       "error": "HTTPError: http_404",
       "status": "error"
     },
     "svarschiki-tg": {
       "added": 0,
-      "checked_at": "2026-12-17T03:28:11.644911Z",
+      "checked_at": "2026-12-17T10:22:15.464566Z",
       "fetched": 6,
-      "last_success_at": "2026-12-17T03:28:11.644928Z",
+      "last_success_at": "2026-12-17T10:22:15.464584Z",
       "status": "ok",
       "stored": 6,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "tatarigami-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "texty-rss": {
-      "checked_at": "2026-12-17T03:27:09.825223Z",
+      "checked_at": "2026-12-17T10:21:45.712037Z",
       "error": "HTTPError: http_404",
       "status": "error"
     },
     "two-majors-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:18.127103Z",
+      "added": 15,
+      "checked_at": "2026-12-17T10:22:22.929061Z",
       "fetched": 199,
-      "last_success_at": "2026-12-17T03:28:18.127120Z",
+      "last_success_at": "2026-12-17T10:22:22.929078Z",
       "status": "ok",
       "stored": 199,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ua-air-assault-web": {
-      "checked_at": "2026-12-17T03:27:10.313049Z",
+      "checked_at": "2026-12-17T10:21:45.795806Z",
       "error": "HTTPError: http_403",
       "status": "error"
     },
     "ua-air-force-tg": {
       "added": 56,
-      "checked_at": "2026-12-17T03:28:20.176621Z",
+      "checked_at": "2026-12-17T10:22:17.735638Z",
+      "error": "ConnectionError: connection_error",
       "fetched": 1000,
       "last_success_at": "2026-12-17T03:28:20.176637Z",
-      "status": "ok",
+      "status": "error",
       "stored": 1000,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ua-border-guard-web": {
       "added": 12,
-      "checked_at": "2026-12-17T03:27:08.293559Z",
+      "checked_at": "2026-12-17T10:21:40.891919Z",
       "error": "HTTPError: http_403",
       "fetched": 12,
       "last_success_at": "2026-11-10T00:29:57.569948Z",
@@ -839,18 +837,18 @@
       "withheld_undated": 0
     },
     "ua-defence-intel-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:27:25.621159Z",
-      "fetched": 26,
-      "last_success_at": "2026-12-17T03:27:25.621167Z",
+      "added": 2,
+      "checked_at": "2026-12-17T10:21:51.881636Z",
+      "fetched": 27,
+      "last_success_at": "2026-12-17T10:21:51.881648Z",
       "status": "ok",
-      "stored": 26,
+      "stored": 27,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ua-defence-intel-web": {
       "added": 0,
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "fetched": 12,
       "last_success_at": "2026-12-16T17:04:51.306627Z",
       "next_due_at": "2026-12-17T17:04:51.306627Z",
@@ -860,75 +858,75 @@
       "withheld_undated": 0
     },
     "ua-dnipro-oblast-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:27:58.619103Z",
+      "added": 2,
+      "checked_at": "2026-12-17T10:22:10.170025Z",
       "fetched": 69,
-      "last_success_at": "2026-12-17T03:27:58.619110Z",
+      "last_success_at": "2026-12-17T10:22:10.170034Z",
       "status": "ok",
       "stored": 69,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ua-donetsk-oblast-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:02.103148Z",
+      "added": 4,
+      "checked_at": "2026-12-17T10:22:07.665924Z",
       "fetched": 53,
-      "last_success_at": "2026-12-17T03:28:02.103156Z",
+      "last_success_at": "2026-12-17T10:22:07.665934Z",
       "status": "ok",
       "stored": 53,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ua-dsns-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:14.603224Z",
+      "added": 10,
+      "checked_at": "2026-12-17T10:22:21.547570Z",
       "fetched": 94,
-      "last_success_at": "2026-12-17T03:28:14.603241Z",
+      "last_success_at": "2026-12-17T10:22:21.547586Z",
       "status": "ok",
       "stored": 94,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ua-dsns-web": {
-      "checked_at": "2026-12-17T03:27:07.513991Z",
+      "checked_at": "2026-12-17T10:21:40.152257Z",
       "error": "HTTPError: http_403",
       "status": "error"
     },
     "ua-energy-web": {
-      "checked_at": "2026-12-17T03:27:08.309377Z",
+      "checked_at": "2026-12-17T10:21:40.815267Z",
       "error": "HTTPError: http_403",
       "status": "error"
     },
     "ua-general-staff-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:27:34.507571Z",
-      "fetched": 59,
-      "last_success_at": "2026-12-17T03:27:34.507579Z",
+      "added": 3,
+      "checked_at": "2026-12-17T10:21:54.207064Z",
+      "fetched": 58,
+      "last_success_at": "2026-12-17T10:21:54.207076Z",
       "status": "ok",
-      "stored": 59,
+      "stored": 58,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ua-general-staff-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "ua-kharkiv-oblast-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:27:39.584015Z",
-      "fetched": 77,
-      "last_success_at": "2026-12-17T03:27:39.584028Z",
+      "added": 6,
+      "checked_at": "2026-12-17T10:22:16.945364Z",
+      "fetched": 79,
+      "last_success_at": "2026-12-17T10:22:16.945374Z",
       "status": "ok",
-      "stored": 77,
+      "stored": 79,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ua-kherson-oblast-tg": {
-      "added": 6,
-      "checked_at": "2026-12-17T03:28:14.206191Z",
+      "added": 13,
+      "checked_at": "2026-12-17T10:22:20.983546Z",
       "fetched": 290,
-      "last_success_at": "2026-12-17T03:28:14.206202Z",
+      "last_success_at": "2026-12-17T10:22:20.983556Z",
       "status": "ok",
       "stored": 290,
       "withheld_recent": 0,
@@ -936,29 +934,29 @@
     },
     "ua-kyiv-city-tg": {
       "added": 2,
-      "checked_at": "2026-12-17T03:27:29.604177Z",
-      "fetched": 96,
-      "last_success_at": "2026-12-17T03:27:29.604184Z",
+      "checked_at": "2026-12-17T10:21:55.496416Z",
+      "fetched": 92,
+      "last_success_at": "2026-12-17T10:21:55.496425Z",
       "status": "ok",
-      "stored": 96,
+      "stored": 92,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ua-kyiv-oblast-tg": {
-      "added": 29,
-      "checked_at": "2026-12-17T03:28:19.307732Z",
-      "fetched": 661,
-      "last_success_at": "2026-12-17T03:28:19.307750Z",
+      "added": 10,
+      "checked_at": "2026-12-17T10:22:27.190970Z",
+      "fetched": 649,
+      "last_success_at": "2026-12-17T10:22:27.190988Z",
       "status": "ok",
-      "stored": 661,
+      "stored": 649,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ua-land-forces-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:27:59.804928Z",
+      "added": 3,
+      "checked_at": "2026-12-17T10:22:00.403756Z",
       "fetched": 47,
-      "last_success_at": "2026-12-17T03:27:59.804937Z",
+      "last_success_at": "2026-12-17T10:22:00.403765Z",
       "status": "ok",
       "stored": 47,
       "withheld_recent": 0,
@@ -966,23 +964,23 @@
     },
     "ua-mod-web": {
       "added": 8,
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:40.145692Z",
+      "error": "HTTPError: http_403",
       "fetched": 8,
       "last_success_at": "2026-12-16T05:54:46.955881Z",
-      "next_due_at": "2026-12-17T05:54:46.955881Z",
-      "status": "skipped_cadence",
+      "status": "error",
       "stored": 8,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ua-mod-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "ua-navy-web": {
       "added": 0,
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "fetched": 0,
       "last_success_at": "2026-12-16T17:04:48.111900Z",
       "next_due_at": "2026-12-17T17:04:48.111900Z",
@@ -993,219 +991,219 @@
     },
     "ua-odesa-oblast-tg": {
       "added": 0,
-      "checked_at": "2026-12-17T03:27:53.852580Z",
-      "fetched": 31,
-      "last_success_at": "2026-12-17T03:27:53.852588Z",
+      "checked_at": "2026-12-17T10:22:06.397961Z",
+      "fetched": 30,
+      "last_success_at": "2026-12-17T10:22:06.397971Z",
       "status": "ok",
-      "stored": 31,
+      "stored": 30,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ua-police-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:17.348353Z",
-      "fetched": 150,
-      "last_success_at": "2026-12-17T03:28:17.348367Z",
+      "added": 6,
+      "checked_at": "2026-12-17T10:22:21.988938Z",
+      "fetched": 148,
+      "last_success_at": "2026-12-17T10:22:21.988957Z",
       "status": "ok",
-      "stored": 150,
+      "stored": 148,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ua-president-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:27:50.572443Z",
-      "fetched": 58,
-      "last_success_at": "2026-12-17T03:27:50.572455Z",
+      "added": 1,
+      "checked_at": "2026-12-17T10:22:09.780686Z",
+      "fetched": 59,
+      "last_success_at": "2026-12-17T10:22:09.780695Z",
       "status": "ok",
-      "stored": 58,
+      "stored": 59,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ua-president-web": {
-      "checked_at": "2026-12-17T03:27:07.569750Z",
+      "checked_at": "2026-12-17T10:21:40.197508Z",
       "error": "HTTPError: http_403",
       "status": "error"
     },
     "ua-president-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "ua-prosecutor-web": {
-      "checked_at": "2026-12-17T03:27:07.612850Z",
+      "checked_at": "2026-12-17T10:21:40.344886Z",
       "error": "HTTPError: http_403",
       "status": "error"
     },
     "ua-railways-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:27:22.462421Z",
-      "fetched": 6,
-      "last_success_at": "2026-12-17T03:27:22.462429Z",
+      "added": 1,
+      "checked_at": "2026-12-17T10:21:52.570370Z",
+      "fetched": 7,
+      "last_success_at": "2026-12-17T10:21:52.570381Z",
       "status": "ok",
-      "stored": 6,
+      "stored": 7,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ua-sbu-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:27:20.859314Z",
+      "added": 1,
+      "checked_at": "2026-12-17T10:21:50.835852Z",
       "fetched": 22,
-      "last_success_at": "2026-12-17T03:27:20.859328Z",
+      "last_success_at": "2026-12-17T10:21:50.835861Z",
       "status": "ok",
       "stored": 22,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ua-sbu-web": {
-      "checked_at": "2026-12-17T03:27:08.847239Z",
+      "checked_at": "2026-12-17T10:21:40.480119Z",
       "error": "HTTPError: http_403",
       "status": "error"
     },
     "ua-sof-web": {
-      "checked_at": "2026-12-17T03:27:11.427362Z",
+      "checked_at": "2026-12-17T10:21:46.852688Z",
       "error": "HTTPError: http_403",
       "status": "error"
     },
     "ua-sumy-oblast-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:27:57.080306Z",
+      "added": 3,
+      "checked_at": "2026-12-17T10:22:04.902649Z",
       "fetched": 49,
-      "last_success_at": "2026-12-17T03:27:57.080315Z",
+      "last_success_at": "2026-12-17T10:22:04.902658Z",
       "status": "ok",
       "stored": 49,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "ua-ukrenergo-web": {
-      "checked_at": "2026-12-17T03:27:07.812119Z",
+      "checked_at": "2026-12-17T10:21:40.434236Z",
       "error": "HTTPError: http_403",
       "status": "error"
     },
     "ua-unmanned-forces-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "ua-weapons-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "ua-zaporizhzhia-oblast-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:27:44.607772Z",
-      "fetched": 30,
-      "last_success_at": "2026-12-17T03:27:44.607780Z",
+      "added": 1,
+      "checked_at": "2026-12-17T10:21:49.258550Z",
+      "fetched": 29,
+      "last_success_at": "2026-12-17T10:21:49.258561Z",
       "status": "ok",
-      "stored": 30,
+      "stored": 29,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "uk-mod-rss": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:07.068186Z",
+      "added": 3,
+      "checked_at": "2026-12-17T10:21:56.709921Z",
       "fetched": 20,
-      "last_success_at": "2026-12-17T03:28:07.068198Z",
+      "last_success_at": "2026-12-17T10:21:56.709931Z",
       "status": "ok",
       "stored": 20,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "us-defense-rss": {
-      "checked_at": "2026-12-17T03:27:07.576317Z",
+      "checked_at": "2026-12-17T10:21:40.289038Z",
       "error": "CollectionError: collection_error",
       "status": "error"
     },
     "veteran-notes-tg": {
       "added": 0,
-      "checked_at": "2026-12-17T03:28:08.963242Z",
+      "checked_at": "2026-12-17T10:22:15.228041Z",
       "fetched": 0,
-      "last_success_at": "2026-12-17T03:28:08.963249Z",
+      "last_success_at": "2026-12-17T10:22:15.228046Z",
       "status": "ok",
       "stored": 0,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "voenacher-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:16.988648Z",
-      "fetched": 145,
-      "last_success_at": "2026-12-17T03:28:16.988665Z",
+      "added": 5,
+      "checked_at": "2026-12-17T10:22:20.657613Z",
+      "fetched": 141,
+      "last_success_at": "2026-12-17T10:22:20.657626Z",
       "status": "ok",
-      "stored": 145,
+      "stored": 141,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "war-on-fakes-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:15.620414Z",
-      "fetched": 35,
-      "last_success_at": "2026-12-17T03:28:15.620431Z",
+      "added": 1,
+      "checked_at": "2026-12-17T10:22:19.485213Z",
+      "fetched": 34,
+      "last_success_at": "2026-12-17T10:22:19.485225Z",
       "status": "ok",
-      "stored": 35,
+      "stored": 34,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "wargonzo-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:12.788889Z",
-      "fetched": 81,
-      "last_success_at": "2026-12-17T03:28:12.788905Z",
+      "added": 5,
+      "checked_at": "2026-12-17T10:22:18.430938Z",
+      "fetched": 79,
+      "last_success_at": "2026-12-17T10:22:18.430954Z",
       "status": "ok",
-      "stored": 81,
+      "stored": 79,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "warspotting-web": {
-      "checked_at": "2026-12-17T03:27:07.526701Z",
+      "checked_at": "2026-12-17T10:21:40.170510Z",
       "error": "HTTPError: http_403",
       "status": "error"
     },
     "wartranslated-x": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "x-discovery-1": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "x-discovery-2": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "x-discovery-3": {
-      "checked_at": "2026-12-17T03:27:02.473515Z",
+      "checked_at": "2026-12-17T10:21:36.815469Z",
       "reason": "X_BEARER_TOKEN is not configured",
       "status": "skipped_config"
     },
     "yuri-podolyaka-tg": {
       "added": 0,
-      "checked_at": "2026-12-17T03:28:15.953979Z",
-      "fetched": 65,
-      "last_success_at": "2026-12-17T03:28:15.953994Z",
+      "checked_at": "2026-12-17T10:22:18.892790Z",
+      "fetched": 60,
+      "last_success_at": "2026-12-17T10:22:18.892801Z",
       "status": "ok",
-      "stored": 65,
+      "stored": 60,
       "withheld_recent": 0,
       "withheld_undated": 0
     },
     "zhivov-tg": {
-      "added": 0,
-      "checked_at": "2026-12-17T03:28:15.238464Z",
-      "fetched": 54,
-      "last_success_at": "2026-12-17T03:28:15.238480Z",
+      "added": 6,
+      "checked_at": "2026-12-17T10:22:17.735488Z",
+      "fetched": 58,
+      "last_success_at": "2026-12-17T10:22:17.735500Z",
       "status": "ok",
-      "stored": 54,
+      "stored": 58,
       "withheld_recent": 0,
       "withheld_undated": 0
     }
   },
-  "since": "2026-12-10T03:27:02.473515Z",
-  "sources_attempted": 106,
+  "since": "2026-12-10T10:21:36.815469Z",
+  "sources_attempted": 112,
   "sources_configured": 149,
-  "sources_skipped": 43,
-  "sources_succeeded": 69,
+  "sources_skipped": 37,
+  "sources_succeeded": 71,
   "status": "partial"
 }
